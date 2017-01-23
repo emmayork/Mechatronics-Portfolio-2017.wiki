@@ -1,0 +1,7 @@
+Welcome to the Mechatronics-Portfolio-2017 wiki!
+
+
+![](http://thechargeraccount.org/wp-content/uploads/2013/02/dpea_logo_transparent.png)
+
+
+This is my DPEA digital programming portfolio for the spring semester of 2017. It contains daily logs, code for the Arcade of Physics, pictures/videos of the games I've worked on, and any other projects I've contributed to.
