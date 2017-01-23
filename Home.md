@@ -7,4 +7,4 @@ Welcome to the Mechatronics-Portfolio-2017 wiki!
 This is my DPEA digital programming portfolio for the spring semester of 2017. It contains daily logs, code for the Arcade of Physics, pictures/videos of the games I've worked on, and any other projects I've contributed to.
 
 **Daily Logs**
-January 23, 2017[January 23, 2017](https://github.com/emmayork/Mechatronics-Portfolio-2017/wiki/January-23,-2017)
+[January 23, 2017](https://github.com/emmayork/Mechatronics-Portfolio-2017/wiki/January-23,-2017)
