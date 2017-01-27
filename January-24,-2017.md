@@ -8,4 +8,5 @@ Setbacks / Challenges / Iterations: We figured out the root cause of why the mot
 
 Next Day Action Plan: Get hardware reassembled, get back to work on the UI for PlateMover.
 
-Photos:
+Photos:   
+![](https://github.com/emmayork/Mechatronics-Portfolio-2017/blob/master/FullSizeRender.jpg)
