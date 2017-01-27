@@ -9,3 +9,5 @@ Setbacks / Challenges / Iterations: While reassembling, we were once again slapp
 Next Day Action Plan: Finish sliders, write demo code.
 
 Photos:
+![](https://github.com/emmayork/Mechatronics-Portfolio-2017/blob/master/IMG_0764.JPG)
+Miles helping with the reassembly.
