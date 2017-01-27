@@ -10,3 +10,4 @@ Next Day Action Plan: Get hardware reassembled, get back to work on the UI for P
 
 Photos:   
 ![](https://github.com/emmayork/Mechatronics-Portfolio-2017/blob/master/FullSizeRender.jpg)
+Blown fuse.
