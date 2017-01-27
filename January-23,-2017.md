@@ -15,6 +15,19 @@ if(plate1Pos.changed || plate2Pos.changed || plate3Pos.changed || plate4Pos.chan
 
 Setbacks / Challenges / Iterations: We were unable to make progress on the reassembly of the PlateMover. The commenting and editing of the code was mostly busywork. The only challenge was that there was a block of code that Doug put in that nobody really knows the purpose of.  
 
+'''cpp
+//Doug made this, nobody knows what it does:
+void motor(bool engaged, int waitTime){
+  int value = (engaged == true) ? HIGH: LOW;
+  digitalWrite(motorPiston, value);
+  
+  if (waitTime > 0) {
+      delay(waitTime);
+  }
+  
+}
+'''
+
 Next Day Action Plan: Get hardware reassembled.
 
 Photos:
