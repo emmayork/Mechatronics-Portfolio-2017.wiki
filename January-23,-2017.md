@@ -9,3 +9,4 @@ Setbacks / Challenges / Iterations: We were unable to make progress on the reass
 Next Day Action Plan: Get hardware reassembled.
 
 Photos:
+![](file:///Users/emmayork/Downloads/IMG_0759.JPG)
