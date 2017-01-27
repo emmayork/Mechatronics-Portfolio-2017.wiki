@@ -23,11 +23,9 @@ void motor(bool engaged, int waitTime){
   
   if (waitTime > 0) {
       delay(waitTime);
-  }
-  
+  } 
 }
 '''
-
 
 Next Day Action Plan: Get hardware reassembled.
 
