@@ -1,9 +1,11 @@
 Date: January 23, 2017
 
-Objective: Fix Kevin's fuckup
+Objective: Replace motor if possible, and make the changes to PlateMover code that Mr. Tran suggested in my performance review on Friday.
 
-Progress Today:
+Progress Today: Mr. Shaeer was needed to press the blue part onto the new DC motor before we could reassemble the hardware, and he was unavailable so no progress was made there. I went through all the PlateMover C++ file and added detailed comments and adjusted the format according to Mr. Tran's suggestions, knowing, like Mr. Tran said, that future students will need these comments to make sense of the file.
 
-Setbacks / Challenges / Iterations: Kevin is a piece of shit???
+Setbacks / Challenges / Iterations: We were unable to make progress on the reassembly of the PlateMover. The commenting and editing of the code was mostly busywork. The only challenge was that there was a block of code that Doug put in that nobody really knows the purpose of.  
 
-Next Day Action Plan:
+Next Day Action Plan: Get hardware reassembled.
+
+Photos:
