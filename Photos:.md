@@ -1,7 +1,7 @@
 ![](https://github.com/emmayork/Mechatronics-Portfolio-2017/blob/master/IMG_0729.jpg)
 Drawing of my magnet pendulum plate idea.
 
-![](https://github.com/emmayork/Mechatronics-Portfolio-2017/blob/master/IMG_0729.jpg)
+![](https://github.com/emmayork/Mechatronics-Portfolio-2017/blob/master/IMG_0732.jpg)
 Prototype of magnet pendulum plate.
 
 ![](https://github.com/emmayork/Mechatronics-Portfolio-2017/blob/master/IMG_0736.jpg)
