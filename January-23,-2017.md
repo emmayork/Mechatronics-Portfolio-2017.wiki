@@ -9,4 +9,5 @@ Setbacks / Challenges / Iterations: We were unable to make progress on the reass
 Next Day Action Plan: Get hardware reassembled.
 
 Photos:
-![](https://github.com/emmayork/Mechatronics-Portfolio-2017/blob/master/IMG_0759.JPG)
+![](https://github.com/emmayork/Mechatronics-Portfolio-2017/blob/master/IMG_0759.JPG)   
+Our disassembled game. The part in my hand holds the motor, once we get it put in.
