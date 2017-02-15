@@ -1,6 +1,6 @@
-Date: January 25, 2017
+Date: February 1, 2017
 
-Objective: Reassemble hardware, look into making slanted sliders for PlateMover UI.
+Objective: Add scenes to Console 5 UI.
 
 Progress Today: Today we added quite a few scenes to the UI. We added chooseGame, demo/play scenes for inclinedPlane and magnetSpinner, and got all the transitions between them and buttons on them working.
 
