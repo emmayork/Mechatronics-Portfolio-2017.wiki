@@ -2,7 +2,14 @@ Date: January 31, 2017
 
 Objective: Get the horizontal sliders to work/improve UI.
 
-Progress Today: We fixed the horizontal sliders, so all 4 sliders looked visually pleasing and actually worked. We added the buttons for the magnet spinner to the center of the scene. Lastly we made a demo function in the hardware, but have yet to add it to the UI.
+Progress Today: We fixed the horizontal sliders, so all 4 sliders looked visually pleasing and actually worked. We added the buttons for the magnet spinner to the center of the scene. 
+
+```js
+ -308, // min value of slider   **changed min max and default values to account for slider being flipped
+                           0, // max value of slider
+```
+
+Lastly we made a demo function in the hardware, but have yet to add it to the UI.
 
 ```cpp
  //DEMO
