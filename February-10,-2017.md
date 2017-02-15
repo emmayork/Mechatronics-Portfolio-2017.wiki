@@ -13,4 +13,4 @@ Setbacks: For the most part, today was pretty straightforward. They mainly consi
 
 Tomorrow: Final review of PlateMover game, figure out if there is anything left to be done.
 
-![]()
+![](https://github.com/emmayork/Mechatronics-Portfolio-2017/blob/master/Capture.PNG)
