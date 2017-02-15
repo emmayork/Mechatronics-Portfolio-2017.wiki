@@ -5,21 +5,50 @@ Objective: Get the horizontal sliders to work/improve UI.
 Progress Today: We fixed the horizontal sliders, so all 4 sliders looked visually pleasing and actually worked. We added the buttons for the magnet spinner to the center of the scene. Lastly we made a demo function in the hardware, but have yet to add it to the UI.
 
 ```cpp
- var angledSliderSize = windowWidth*0.1;
-  this.angledSliderPlate2 = new AngledSlider(
-                  windowWidth*0.1, // x1 position
-                  windowHeight*0.1, // y1 position
-                  windowWidth*0.5, // x2 position
-                  windowHeight*0.5, // y2 position
-                  0, //min
-                  308, //max
-                  0, //def4
-                  angledSliderSize, //size    
-                  this.dynamicChangePosition2.bind(this),// action to call on slider change
-                  .4,//percentage
-                  null); //drawText
-  this.angledSliderPlate2.sliderImage(sliderLogo); // "sliderImage" sets the image of the knob of the slider object
-  this.addActor(this.angledSliderPlate2); // adds slider to scene)
+ //DEMO
+
+void events::demo(){
+  
+//demo plate 1  
+events::plate1Move();
+events::spinSlow();
+delay(slowDemoTime);
+events::gradualOn();
+delay(fastDemoTime);
+events::spinnerButtonOff();
+delay(coastDemoTime);
+events::plate1Home();
+
+//demo plate 2
+events::plate2Move();
+events::spinSlow();
+delay(slowDemoTime);
+events::gradualOn();
+delay(fastDemoTime);
+events::spinnerButtonOff();
+delay(coastDemoTime);
+events::plate2Home();
+
+//demo plate 3
+events::plate3Move();
+events::spinSlow();
+delay(slowDemoTime);
+events::gradualOn();
+delay(fastDemoTime);
+events::spinnerButtonOff();
+delay(coastDemoTime);
+events::plate3Home();
+
+//demo plate 4
+events::plate4Move();
+events::spinSlow();
+delay(slowDemoTime);
+events::gradualOn();
+delay(fastDemoTime);
+events::spinnerButtonOff();
+delay(coastDemoTime);
+events::plate4Home();
+}
 ```
 Setbacks / Challenges / Iterations: Today's progress was smooth, which is why we got so much accomplished. The only stumble we ran into was when we were making the horizontal slider for plate 4, we realized we had to change the max value to be negative and set the right end of the slider to 0 (because this slider is a mirrored version of a normal slider, intended to reflect the way the plates actually look in the game). 
 
