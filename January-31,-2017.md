@@ -104,11 +104,6 @@ Setbacks / Challenges / Iterations: Today's progress was smooth, which is why we
 Next Day Action Plan: Add scenes to the UI for choosing which game to play and choosing between "play" and "demo".
 
 Photos:
-![](https://github.com/emmayork/Mechatronics-Portfolio-2017/blob/master/IMG_0764.JPG)
-Miles helping with the reassembly.
+![](https://github.com/emmayork/Mechatronics-Portfolio-2017/blob/master/Screen%20Shot%202017-02-14%20at%2011.35.06%20PM.png)
+Sliders and spinner buttons.
 
-![](https://github.com/emmayork/Mechatronics-Portfolio-2017/blob/master/25%20jam%20big%20slide.PNG)
-Attempt at building slanted slider.
-
-![](https://github.com/emmayork/Mechatronics-Portfolio-2017/blob/master/jan%2025%20weird%20slant%20slider.PNG)
-Attempt at building slanted slider on same page as others.
