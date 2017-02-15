@@ -15,12 +15,9 @@ This is my DPEA digital programming portfolio for the spring semester of 2017. I
    [January 23, 2017](https://github.com/emmayork/Mechatronics-Portfolio-2017/wiki/January-23,-2017)     
    [January 24, 2017](https://github.com/emmayork/Mechatronics-Portfolio-2017/wiki/January-24,-2017)     
    [January 25, 2017](https://github.com/emmayork/Mechatronics-Portfolio-2017/wiki/January-25,-2017)  
-   [January 27, 2017](https://github.com/emmayork/Mechatronics-Portfolio-2017/wiki/January-27,-2017)  
    [January 30, 2017](https://github.com/emmayork/Mechatronics-Portfolio-2017/wiki/January-30,-2017)  
 ## February    
    [February 1, 2017](https://github.com/emmayork/Mechatronics-Portfolio-2017/wiki/February-1,-2017)  
-   [February 7, 2017](https://github.com/emmayork/Mechatronics-Portfolio-2017/wiki/February-7,-2017)  
-   [February 8, 2017](https://github.com/emmayork/Mechatronics-Portfolio-2017/wiki/February-8,-2017)  
    [February 10, 2017](https://github.com/emmayork/Mechatronics-Portfolio-2017/wiki/February-10,-2017)      
    [February 13, 2017](https://github.com/emmayork/Mechatronics-Portfolio-2017/wiki/February-13,-2017)    
    [February 14, 2017](https://github.com/emmayork/Mechatronics-Portfolio-2017/wiki/February-14,-2017)    
